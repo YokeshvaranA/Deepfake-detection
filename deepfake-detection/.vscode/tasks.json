@@ -1,0 +1,78 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Backend: Benchmark Image Confidence (200)",
+      "type": "shell",
+      "command": "${workspaceFolder}/backend/.venv311/Scripts/python.exe",
+      "args": [
+        "-u",
+        "${workspaceFolder}/backend/scripts/benchmark_image_confidence.py",
+        "--root",
+        "datasets/image_val",
+        "--per-class",
+        "100",
+        "--timeout",
+        "60",
+        "--retries",
+        "2",
+        "--retry-delay",
+        "0.5"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: Benchmark Video Confidence",
+      "type": "shell",
+      "command": "${workspaceFolder}/backend/.venv311/Scripts/python.exe",
+      "args": [
+        "-u",
+        "${workspaceFolder}/backend/scripts/benchmark_video_audio_confidence.py",
+        "--base-url",
+        "http://127.0.0.1:5001",
+        "--video-max",
+        "15",
+        "--audio-max",
+        "1",
+        "--timeout",
+        "120",
+        "--retries",
+        "2",
+        "--retry-delay",
+        "0.75"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: Benchmark Audio Confidence",
+      "type": "shell",
+      "command": "${workspaceFolder}/backend/.venv311/Scripts/python.exe",
+      "args": [
+        "-u",
+        "${workspaceFolder}/backend/scripts/benchmark_video_audio_confidence.py",
+        "--base-url",
+        "http://127.0.0.1:5001",
+        "--video-max",
+        "1",
+        "--audio-max",
+        "10",
+        "--timeout",
+        "120",
+        "--retries",
+        "2",
+        "--retry-delay",
+        "0.75"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

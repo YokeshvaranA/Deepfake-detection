@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: truthguard-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: FLASK_PORT
+        value: 10000
+      - key: FLASK_DEBUG
+        value: 0
+      - key: PYTHONUNBUFFERED
+        value: 1

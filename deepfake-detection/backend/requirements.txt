@@ -1,0 +1,10 @@
+Flask==3.0.3
+flask-cors==4.0.1
+numpy==1.26.4
+opencv-python==4.10.0.84
+librosa==0.10.2.post1
+matplotlib==3.9.0
+tensorflow==2.16.1
+soundfile==0.12.1
+mtcnn==0.1.1
+scikit-learn==1.8.0

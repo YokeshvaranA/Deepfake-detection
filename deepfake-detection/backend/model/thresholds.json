@@ -1,0 +1,10 @@
+{
+  "image": 0.495,
+  "video": 0.5,
+  "audio": 0.5,
+  "uncertainty_margin": 0.0,
+  "confidence_temperature": 0.14,
+  "image_confidence_temperature": 0.14,
+  "video_confidence_temperature": 0.03,
+  "audio_confidence_temperature": 0.03
+}

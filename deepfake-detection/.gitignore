@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+backend/.venv/
+backend/.venv*/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*.log
+
+# Build / runtime artifacts
+*.log
+*.tmp
+backend/uploads/
+backend/static/gradcam/
+backend/truthguard.db
+
+# Local env files
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+
+# Large ML artifacts (keep placeholders if needed)
+backend/model/*.h5
+backend/model/*.keras
+backend/model/*.ckpt
+backend/model/*.pb
+backend/model/*.tflite
